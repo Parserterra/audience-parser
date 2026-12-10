@@ -1,0 +1,16 @@
+# Локальные файлы и секреты
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.session
+*.session-journal
+credentials.json
+secrets/
+data/
+exports/
+node_modules/
+.venv/
+__pycache__/
